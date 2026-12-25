@@ -1,2 +1,18 @@
-node_modules/
+# Environment files - never upload secrets
 .env
+.env.*
+!.env.example
+
+# Node dependencies
+node_modules/
+
+# Build output
+dist/
+build/
+
+# Logs
+*.log
+
+# Editor and OS files
+.vscode/
+.DS_Store
